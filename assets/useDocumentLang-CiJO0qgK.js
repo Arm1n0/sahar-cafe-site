@@ -1,1 +1,0 @@
-import{r as n}from"./index-DKJ8ILKc.js";function u(a="fa"){const[t,o]=n.useState(a);return n.useLayoutEffect(()=>{const e=document.documentElement;e.lang=t,e.dir=t==="fa"?"rtl":"ltr"},[t]),[t,o]}export{u};
